@@ -99,6 +99,7 @@ nav{display:none}
 .hero{padding-top:112px}
 .hgrid{grid-template-columns:1fr;gap:30px}
 .himg{order:-1;padding:0 12px 0 0}
+.himg:before{display:none}
 .himg img{aspect-ratio:1/1.05;border-radius:220px 220px 10px 10px;object-position:center 35%}
 .himg figcaption{display:none}
 .three{grid-template-columns:1fr}
